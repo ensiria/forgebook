@@ -48,7 +48,7 @@
   "dependencies": {
     "@forgebook/story-format": "workspace:*",
     "@forgebook/svelte": "workspace:*",
-    "vite": "^8.3.4"
+    "vite": "^8.4.1"
   },
   "peerDependencies": {
     "forgebook": "workspace:^",
@@ -65,7 +65,7 @@
     "@forgebook/tools": "workspace:*",
     "@forgebook/typescript-config": "workspace:*",
     "@sveltejs/kit": "3.1.1",
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.2",
     "@types/node": "24.19.2",
     "forgebook": "workspace:*",
     "happy-dom": "21.0.4",
@@ -73,7 +73,7 @@
     "svelte": "5.57.3",
     "svelte-check": "4.7.8",
     "typescript": "npm:typescript@6.0.3",
-    "vite": "8.3.5",
+    "vite": "8.4.1",
     "vitest": "5.0.5"
   },
   "publishConfig": {
